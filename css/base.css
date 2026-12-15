@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #253a31; background: #faf8ef; font: 16px/1.75 "Microsoft YaHei", "PingFang SC", sans-serif; }
+h1, h2, h3 { margin: 0 0 .45em; line-height: 1.25; }
+h1, h2 { font-family: "Songti SC", SimSun, serif; }
+h1 { font-size: clamp(2.55rem, 6.2vw, 5rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
+h3 { font-size: 1.18rem; }
+p { margin: 0 0 .9rem; }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #b46427; outline-offset: 4px; }
+img, video { display: block; width: 100%; }
+figure { margin: 0; }
+figcaption { font-size: .83rem; color: #606858; padding: .65rem 0; }
+audio { width: min(100%, 420px); display: block; margin: .65rem 0; }
+dt { font-weight: bold; margin-top: .6rem; }
+dd { margin: 0 0 .5rem; }
+ul, ol { padding-left: 1.4rem; }
